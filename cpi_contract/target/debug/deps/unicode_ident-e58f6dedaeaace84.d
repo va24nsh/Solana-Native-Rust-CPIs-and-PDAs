@@ -1,0 +1,8 @@
+/home/vansh/Desktop/solana-pda-cpi/cpi_contract/target/debug/deps/libunicode_ident-e58f6dedaeaace84.rmeta: /home/vansh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/unicode-ident-1.0.19/src/lib.rs /home/vansh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/unicode-ident-1.0.19/src/tables.rs
+
+/home/vansh/Desktop/solana-pda-cpi/cpi_contract/target/debug/deps/libunicode_ident-e58f6dedaeaace84.rlib: /home/vansh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/unicode-ident-1.0.19/src/lib.rs /home/vansh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/unicode-ident-1.0.19/src/tables.rs
+
+/home/vansh/Desktop/solana-pda-cpi/cpi_contract/target/debug/deps/unicode_ident-e58f6dedaeaace84.d: /home/vansh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/unicode-ident-1.0.19/src/lib.rs /home/vansh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/unicode-ident-1.0.19/src/tables.rs
+
+/home/vansh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/unicode-ident-1.0.19/src/lib.rs:
+/home/vansh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/unicode-ident-1.0.19/src/tables.rs:
